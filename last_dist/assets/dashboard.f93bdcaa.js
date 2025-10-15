@@ -1,0 +1,1 @@
+import{a7 as u,r as d,a8 as n}from"./index.9d4ac933.js";const i=u("dashboard",()=>{const a=d({});function o(r){a.value={...r}}function s(r=1){let t="v1/customer/dashboard";return r!==-1&&(t+=`/${r}`),n.get(t).then(({data:e})=>e).catch(({response:e})=>{o(e.data.errors)})}return{errors:a,dashboardData:s}});export{i as u};

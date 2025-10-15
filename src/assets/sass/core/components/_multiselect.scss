@@ -1,0 +1,51 @@
+.multiselect-tag {
+    background: var(--#{$prefix}warning);
+    color: var(--#{$prefix}primary);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 2px 0 2px 8px;
+    border-radius: 8px;
+    margin-right: 5px;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+    cursor: text;
+    white-space: nowrap;
+}
+
+.multiselect-option.is-selected {
+    background: var(--#{$prefix}primary);
+}
+
+.toolbar_multiselect{
+    .multiselect-input {
+        border-radius: 0.425rem!important;
+        border: 0px!important;
+        min-height: 38px !important;
+        font-size: 0.95rem !important;
+        font-weight: 500;        
+        color: $input-solid-placeholder-color;
+    }
+
+    .multiselect-placeholder{
+        color: $input-solid-placeholder-color!important;
+    }
+
+    .multiselect-option{
+        font-size: 0.95rem !important;
+        font-weight: 500;  
+    }    
+}
+
+.multiselect-option.is-pointed{
+    background-color: var(--#{$prefix}primary-light)!important; 
+}
+
+.multiselect-option{
+    &.active,
+        &.visited,
+            &:hover {
+                    background-color: var(--#{$prefix}primary-light);    
+            }             
+    
+}

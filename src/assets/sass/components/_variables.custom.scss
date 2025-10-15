@@ -1,0 +1,52 @@
+//
+// To make future updates easier consider overriding the global variables from _variables.bootstrap.scss and _variables.custom.scss for current demo in this file.
+// Note that this file is included first and variables defined in _variables.bootstrap.scss and _variables.custom.scss
+// are not accessible in this file but you can override any global variable as shown below:
+//
+
+// Bootstrap color system
+$white: 											#ffffff;
+$gray-500:                                          #A1A5B7 !default;
+$gray-100:                                          #F3F6F9 !default;
+
+// Theme colors
+// Primary
+$primary:       									#7059D9;
+$primary-active:    								#540fb8;
+$primary-light:    								    #ebe7ff;
+$primary-light-dark:    							#212e48;
+$primary-inverse:  									$white;
+
+// Success
+$success:       									#70b873;
+$success-active:    								#49914b;
+$success-light:    									#e8fff3;
+$success-light-dark:    							#1c3238;
+$success-inverse:  									$white;
+
+// Secondary colors
+$secondary: 					                    $gray-500 !default;
+$secondary-inverse:				                    $gray-100 !default;
+
+// Info
+$info:       									    #7239ea;
+$info-active:    									#5014d0;
+$info-light:    									#B07DF5;
+$info-light-dark:    								#2f264f;
+$info-inverse:  									$white;
+
+// Danger
+$danger:       									    #f1416c;
+$danger-active:    									#d9214e;
+$danger-light:    									#fff5f8;
+$danger-light-dark:    								#3a2434;
+$danger-inverse:  									$white;
+
+// Warning
+$warning:       									#f2d64c;
+$warning-active:    								#C9AC20;
+$warning-light:    									#fff8dd;
+$warning-light-dark:    							#392f28;
+$warning-inverse:  									$white;
+
+$gray-700:                                          #8C9497 !default;

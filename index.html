@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="description" content="Doubly App" />
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700">
+  <link rel="stylesheet" href="/splash-screen.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Doubly | Admin</title>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16696905022"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){
+        dataLayer.push(arguments);
+    }
+    gtag('js', new Date());
+
+    gtag('config', 'AW-16696905022');
+
+    document.addEventListener('successContact', function () {
+        gtag('event', 'conversion', {
+            'send_to': 'AW-16696905022/OsdWCLa2m9EZEL6a2pk-',
+            'value': 1.0,
+            'currency': 'BRL'
+        });
+    });
+  </script>
+</head>
+
+<body class="page-loading">
+    <!--begin::Theme mode setup on page load-->
+    <script>
+        let themeMode = "light";
+
+        if (localStorage.getItem("kt_theme_mode_value")) {
+            themeMode = localStorage.getItem("kt_theme_mode_value");
+        }
+
+        if (themeMode === "system") {
+            themeMode = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+
+        document.documentElement.setAttribute("data-bs-theme", themeMode);
+    </script>
+    <!--end::Theme mode setup on page load-->
+
+    <div id="app"></div>
+
+    <!--begin::Loading markup-->
+    <div id="splash-screen" class="splash-screen">
+        <img src="/media/logos/default-dark.svg" class="dark-logo" alt="Doubly dark logo" />
+        <img src="/media/logos/default.svg" class="light-logo" alt="Doubly light logo" />
+        <span>Loading ...</span>
+    </div>
+    <!--end::Loading markup-->
+
+    <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

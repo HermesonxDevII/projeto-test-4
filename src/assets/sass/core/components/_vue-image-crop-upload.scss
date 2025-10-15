@@ -1,0 +1,16 @@
+.vue-image-crop-upload .vicp-wrap .vicp-step1 .vicp-operate a, .vue-image-crop-upload .vicp-wrap .vicp-step2 .vicp-operate a {    
+   @extend .btn;
+   @extend .btn-secondary;
+   @extend .w-150px;
+   padding: calc(0.775rem + 1px) calc(1.5rem + 1px)!important;
+   height: auto!important;
+}
+
+.vue-image-crop-upload .vicp-wrap .vicp-step2 .vicp-operate .vicp-operate-btn {    
+    @extend .btn-success;
+ }
+
+ .vue-image-crop-upload  .vicp-preview-item span{
+    @extend .fs-7;
+    color: var(--bs-text-primary) !important;
+ }

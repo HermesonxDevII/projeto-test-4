@@ -1,0 +1,1 @@
+import{a7 as n,r as s,a8 as u}from"./index.c2c11d55.js";const c=n("country",()=>{const e=s({});function t(r){e.value={...r}}function o(){return u.get("v1/countries").then(({data:r})=>r).catch(({response:r})=>{t(r.data.errors)})}return{getAllCountries:o,errors:e}});export{c as u};

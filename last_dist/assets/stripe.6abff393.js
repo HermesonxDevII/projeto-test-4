@@ -1,0 +1,1 @@
+import{a7 as o,r as a,a8 as i}from"./index.9d4ac933.js";const c=o("stripe",()=>{const e=a({});function t(r){e.value={...r}}function n(){return i.get("v1/partner/stripe/account_onboarding_link").then(({data:r})=>r).catch(({response:r})=>{t(r.data.errors)})}return{errors:e,getAccountOnboardingLink:n}});export{c as u};

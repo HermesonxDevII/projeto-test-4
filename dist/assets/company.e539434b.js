@@ -1,0 +1,1 @@
+import{a7 as o,r as a,a8 as s}from"./index.c2c11d55.js";const i=o("company",()=>{const e=a({});function t(r){e.value={...r}}function n(){return s.get("v1/partner/companies/").then(({data:r})=>r).catch(({response:r})=>{t(r.data.errors)})}return{errors:e,getAllCompanies:n}});export{i as u};

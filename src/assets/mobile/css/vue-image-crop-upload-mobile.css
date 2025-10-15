@@ -1,0 +1,22 @@
+.vue-image-crop-upload {
+  padding: 20px;
+}
+.vicp-wrap {
+  max-width: calc(100% - 60px);
+  height: fit-content !important;
+}
+.vicp-operate {
+  position: relative !important;
+  right: auto !important;
+  bottom: auto !important;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.vicp-operate > a {
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+.vicp-success {
+  line-height: 20px !important;
+}
